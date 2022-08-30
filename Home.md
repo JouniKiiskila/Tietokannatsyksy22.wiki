@@ -29,6 +29,9 @@ class Person():
 ```
 > :warning: Älä koskaan...
 
+> :bulb: Päivän vinkki
+
+
 
     
 
