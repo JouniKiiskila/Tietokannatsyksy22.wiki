@@ -6,3 +6,8 @@
 |---|---|
 Kehitysympärstön asentamnen | [https://github.com/Raision-seudun-koulutuskuntayhtyma/VSCode-Python](https://github.com/Raision-seudun-koulutuskuntayhtyma/VSCode-Python)
 PyQT5 käyttöliittymät | [PyQT5 käyttöliittymät](https://github.com/TiViOpetus/QtUIharjoituksia)
+Varastohallinnan suunnittelu | [https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta) 
+WarehuoseTools |[https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools](https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools)
+
+
+
