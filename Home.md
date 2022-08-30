@@ -8,6 +8,8 @@ Kehitysympärstön asentamnen | [https://github.com/Raision-seudun-koulutuskunta
 PyQT5 käyttöliittymät | [PyQT5 käyttöliittymät](https://github.com/TiViOpetus/QtUIharjoituksia)
 Varastohallinnan suunnittelu | [https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Varastohallinta) 
 WarehuoseTools |[https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools](https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools)
+Konsolisovelluksen suunnittelu ja testaus | [https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta)
+
 
 
 
