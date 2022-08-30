@@ -10,6 +10,10 @@ Varastohallinnan suunnittelu | [https://github.com/Raision-seudun-koulutuskuntay
 Varastohallintaohjelman työkalut |[https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools](https://github.com/Raision-seudun-koulutuskuntayhtyma/WarehouseTools)
 Konsolisovelluksen suunnittelu ja testaus | [https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta](https://github.com/Raision-seudun-koulutuskuntayhtyma/Painonhallinta)
 
+## Powershell-scriptien salliminen
+
+Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennettyja scriptejä, hänelle on annettava suoritusoikeus: `Set ExecutionPolicy-ExecutionPolicy RmoteSigned`
+
 
 
 
