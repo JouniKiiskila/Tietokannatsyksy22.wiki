@@ -26,8 +26,8 @@ class Person():
     """Class for storing person information"""
     def __init__(self, firstName, lastName):
         self.firstName = firstName
-
 ```
+> :warning: Älä koskaan...
 
 
     
