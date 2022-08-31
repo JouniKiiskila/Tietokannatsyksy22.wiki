@@ -16,8 +16,6 @@ Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennettyja scriptejä,
 
 # PostgreSQL
 
-Asennushakemisto: 
-
 Installation Directory: `C:\Program Files\PostgreSQL\14`
 
 Server Installation Directory: `C:\Program Files\PostgreSQL\14`
