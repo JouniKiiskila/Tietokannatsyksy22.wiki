@@ -18,31 +18,31 @@ Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennettyja scriptejä,
 
 Kehitysympäristön tietokantapalvelimena on **PostgreSQL Server 14** [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 
-Installation Directory: `C:\Program Files\PostgreSQL\14`
+* Installation Directory: `C:\Program Files\PostgreSQL\14`
 
-Server Installation Directory: `C:\Program Files\PostgreSQL\14`
+* Server Installation Directory: `C:\Program Files\PostgreSQL\14`
 
-Data Directory: `C:\Program Files\PostgreSQL\14\data`
+* Data Directory: `C:\Program Files\PostgreSQL\14\data`
 
-Database Port: `5432`
+* Database Port: `5432`
 
-Locale: Finnish - Finland
+* Locale: Finnish - Finland
 
-Database Superuser: `postgres`
+* Database Superuser: `postgres`
 
-Database Superuser Password: `Q2werty`
+* Database Superuser Password: `Q2werty`
 
-Operating System Account: `NT AUTHORITY\NetworkService`
+* Operating System Account: `NT AUTHORITY\NetworkService`
 
-Database Service: `postgresql-x64-14`
+* Database Service: `postgresql-x64-14`
 
-Command Line Tools Installation Directory: `C:\Program Files\PostgreSQL\14`
+* Command Line Tools Installation Directory: `C:\Program Files\PostgreSQL\14`
 
-pgAdmin4 Installation Directory: `C:\Program Files\PostgreSQL\14\pgAdmin 4`
+* pgAdmin4 Installation Directory: `C:\Program Files\PostgreSQL\14\pgAdmin 4`
 
-Stack Builder Installation Directory: `C:\Program Files\PostgreSQL\14`
+* Stack Builder Installation Directory: `C:\Program Files\PostgreSQL\14`
 
-Installation Log: `C:\Users\Jouni\AppData\Local\Temp\install-postgresql.log`
+* Installation Log: `C:\Users\Jouni\AppData\Local\Temp\install-postgresql.log`
 
 ```
 
