@@ -24,6 +24,8 @@ Data Directory: `C:\Program Files\PostgreSQL\14\data`
 
 Database Port: `5432`
 
+Locale: Finnish - Finland
+
 Database Superuser: `postgres`
 
 Database Superuser Password: `Q2werty`
