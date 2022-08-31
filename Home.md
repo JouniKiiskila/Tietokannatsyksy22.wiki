@@ -26,7 +26,7 @@ Database Port: `5432`
 
 Database Superuser: `postgres`
 
-Database Superuser: `Password: Q2werty`
+Database Superuser Password: `Q2werty`
 
 Operating System Account: `NT AUTHORITY\NetworkService`
 
