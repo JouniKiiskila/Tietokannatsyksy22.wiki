@@ -16,6 +16,8 @@ Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennettyja scriptejä,
 
 # PostgreSQL
 
+Kehitysympäristön tietokantapalvelimena on **PostgresSQL Server 14** [https://www.enterprisedb.com/downloads/postgres-postgresql-downloads](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+
 Installation Directory: `C:\Program Files\PostgreSQL\14`
 
 Server Installation Directory: `C:\Program Files\PostgreSQL\14`
