@@ -14,23 +14,22 @@ Konsolisovelluksen suunnittelu ja testaus | [https://github.com/Raision-seudun-k
 
 Jotta käyttäjä voi suorittaa paikalliseen koneeseen tallennettyja scriptejä, hänelle on annettava suoritusoikeus: `Set ExecutionPolicy-ExecutionPolicy RmoteSigned`
 
-```python
-# SOVELLUKSEN PÄÄOHJELMA
+# PostgreSQL
 
-# Kirjastojen ja modulien lataus
-import datetime
+Asennushakemisto: 
 
-# Luokka-määritykset
-
-class Person():
-    """Class for storing person information"""
-    def __init__(self, firstName, lastName):
-        self.firstName = firstName
-```
-> :warning: Älä koskaan...
-
-> :bulb: Päivän vinkki
-
+Installation Directory: `C:\Program Files\PostgreSQL\14`
+Server Installation Directory: `C:\Program Files\PostgreSQL\14`
+Data Directory: `C:\Program Files\PostgreSQL\14\data`
+Database Port: `5432`
+Database Superuser: `postgres`
+Database Superuser: `Password: Q2werty`
+Operating System Account: `NT AUTHORITY\NetworkService`
+Database Service: `postgresql-x64-14`
+Command Line Tools Installation Directory: `C:\Program Files\PostgreSQL\14`
+pgAdmin4 Installation Directory: `C:\Program Files\PostgreSQL\14\pgAdmin 4`
+Stack Builder Installation Directory: `C:\Program Files\PostgreSQL\14`
+Installation Log: `C:\Users\Jouni\AppData\Local\Temp\install-postgresql.log`
 
 
     
