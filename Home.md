@@ -67,13 +67,6 @@ Installation Log: C:\Users\Jouni\AppData\Local\Temp\install-postgresql.log
 * Apache-webpalvelin: `C:\Program Files (x86)\edb\pem\httpd` portti `8080`
 
 ```
-![Postgres 1](https://github.com/JouniKiiskila/Tietokannatsyksy22/blob/main/docs/images/STACKB~1.png)
-![Postgres 2](https://github.com/JouniKiiskila/Tietokannatsyksy22/blob/main/docs/images/STACKB~2.png)
-![Postgres 2](https://github.com/JouniKiiskila/Tietokannatsyksy22/blob/main/docs/images/STACKB~3.png)
-
-![Postgres 2](https://github.com/JouniKiiskila/Tietokannatsyksy22/blob/main/docs/images/STACKB~4.png)
-![Postgres 2](https://github.com/JouniKiiskila/Tietokannatsyksy22/blob/main/docs/images/STACKB~5.png)
-![Postgres 2](https://github.com/JouniKiiskila/Tietokannatsyksy22/blob/main/docs/images/STACKB~6.png)
 
 
     
