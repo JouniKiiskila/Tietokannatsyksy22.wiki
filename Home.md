@@ -68,7 +68,8 @@ Installation Log: C:\Users\Jouni\AppData\Local\Temp\install-postgresql.log
 
 ```
 
-
+# SQL Power Architect
+Käsitemallien (Entity Relationship model) luomiseen käytetään vanhaa sovellusta, jonka käyttöön ja JDBC-ajurien asentamiseen voi tutustua syksyn 2021 [tietokantarepositoriossa](https://github.com/Raision-seudun-koulutuskuntayhtyma/Tietokannat/wiki/PostgreSQL#sql-power-architect)
     
 
 
