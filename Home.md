@@ -76,3 +76,5 @@ Käsitemallien (Entity Relationship model) luomiseen käytetään vanhaa sovellu
 
 
 
+
+
